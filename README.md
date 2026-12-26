@@ -1,5 +1,9 @@
 # AirCue – Handheld AI Gesture Presenter
 
+[![Platform](https://img.shields.io/badge/Platform-ESP32-orange.svg)](https://www.espressif.com/en/products/socs/esp32)
+[![Order PCB on PCBWay](https://img.shields.io/badge/PCB-Order%20on%20PCBWay-ff6a00.svg?logo=kicad&logoColor=white)](https://pcbway.com/g/4Aojj9)
+[![Store](https://img.shields.io/badge/Tindie-Store-green.svg)](https://www.tindie.com/stores/gero87/)
+
 A handheld presenter remote that runs a tiny neural network **on the microcontroller** to tell deliberate gestures (swipe, circle, tilt) from the natural hand movement of someone who is talking. It pairs with a computer as a standard **Bluetooth keyboard**. No cloud, no phone, no app.
 
 > Built for the [Tindie AI Hardware Creative Challenge 2026](https://www.tindie.com/campaigns/ai-hardware-2026/).
@@ -176,6 +180,16 @@ The same approach could become a low-effort input device for people who do not h
 - [U8g2](https://github.com/olikraus/u8g2) for the OLED, [NimBLE-Arduino](https://github.com/h2zero/NimBLE-Arduino) for Bluetooth LE, and the Arduino core for ESP32.
 - PCB manufactured by [PCBWay](https://www.pcbway.com), using the coupon provided for the challenge.
 - Project started in November 2026 specifically for the Tindie AI Hardware Creative Challenge.
+
+# Credits and Special Thanks
+
+<img width="190" height="60" alt="immagine" src="https://github.com/user-attachments/assets/9cf2138a-ff01-4f73-9bec-2870b1177165" />
+
+The PCBs for this product are sponsored and produced by PCBWay. As always, their service was amazing and the facbrication as well as the shipping was fast. Because of the all-in-one customs and shipping price the handling of taxes and other fees was very easy.
+
+You can make your own PCB at:
+
+https://pcbway.com/g/4Aojj9
 
 ## License
 
